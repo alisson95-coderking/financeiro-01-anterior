@@ -1,0 +1,19 @@
+Finanças do 01 — versão iPhone (Tela de Início) — v2.7 (versão definitiva)
+========================================================
+
+Novidade v2.7: categoria Saúde (💊) na grade de categorias,
+ inclusive para dados já salvos. Mantém a v2.6: saldo estilo banco — Saldo = (Minha Renda + Rendas
+Extras) − contas marcadas como Pagas. Pagar uma conta desconta na
+hora, receber um valor soma na hora; conta ainda não paga não
+desconta. Abaixo do saldo aparece a última movimentação e há um
+card Extrato com o histórico (data, valor e saldo).
+
+1. Hospede esta pasta (arrastar para o Vercel ou enviar os arquivos
+   para um repositório do GitHub Pages).
+2. Abra o endereço publicado no Safari do iPhone.
+3. Toque em Compartilhar (quadrado com seta para cima).
+4. Toque em "Adicionar à Tela de Início" e confirme.
+
+O app abre em tela cheia, com ícone próprio, e os dados ficam
+salvos no aparelho (localStorage). Depois da primeira abertura
+com internet, ele também funciona offline.
