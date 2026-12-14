@@ -1,5 +1,5 @@
 /* Finanças do 01 — cache do app para uso offline */
-var CACHE = "financas-01-v2.7-ios1";
+var CACHE = "financas-01-v2.8-ios1";
 var ARQUIVOS = ["./", "./index.html", "./manifest.webmanifest",
   "./apple-touch-icon.png", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", function (e) {

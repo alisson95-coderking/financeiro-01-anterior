@@ -1,12 +1,15 @@
-Finanças do 01 — versão iPhone (Tela de Início) — v2.7 (versão definitiva)
+Finanças do 01 — versão iPhone (Tela de Início) — v2.8 (versão anterior azul)
 ========================================================
 
-Novidade v2.7: categoria Saúde (💊) na grade de categorias,
- inclusive para dados já salvos. Mantém a v2.6: saldo estilo banco — Saldo = (Minha Renda + Rendas
-Extras) − contas marcadas como Pagas. Pagar uma conta desconta na
-hora, receber um valor soma na hora; conta ainda não paga não
-desconta. Abaixo do saldo aparece a última movimentação e há um
-card Extrato com o histórico (data, valor e saldo).
+Novidade v2.8: criação de perfil na primeira abertura (nome +
+foto opcional, com opção de pular). Quem já tem nome/foto salvos
+não é obrigado a criar de novo e nenhum dado é apagado. A foto e
+o nome do perfil aparecem na placa azul do Início (toque na foto
+para editar). Na página Perfil dá para trocar nome e foto e
+remover a foto. Mantém a categoria Saúde (💊) e o saldo estilo
+banco: Saldo = (Minha Renda + Rendas Extras) − contas marcadas
+como Pagas. Pagar uma conta desconta na hora, receber um valor
+soma na hora; conta ainda não paga não desconta.
 
 1. Hospede esta pasta (arrastar para o Vercel ou enviar os arquivos
    para um repositório do GitHub Pages).
@@ -14,6 +17,7 @@ card Extrato com o histórico (data, valor e saldo).
 3. Toque em Compartilhar (quadrado com seta para cima).
 4. Toque em "Adicionar à Tela de Início" e confirme.
 
-O app abre em tela cheia, com ícone próprio, e os dados ficam
-salvos no aparelho (localStorage). Depois da primeira abertura
-com internet, ele também funciona offline.
+Se já tinha o app na Tela de Início, feche e reabra (ou recarregue
+a página no Safari) para pegar a v2.8; confira "v2.8" no rodapé.
+Os dados ficam salvos no aparelho (localStorage) e são mantidos.
+Depois da primeira abertura com internet, ele também funciona offline.
